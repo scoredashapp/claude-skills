@@ -16,6 +16,7 @@ A collection of reusable agent skills for browser work, hosting, video productio
 | `instagram-post-seo` | Create SEO-aware Instagram post and Reel captions with relevant keywords and hashtags. |
 | `media-use` | Source, generate, and prepare video media and audio. |
 | `reverse-any-video` | Rebuild a reference video as an editable HyperFrames project. |
+| `scoredash-yt-seo` | Create ScoreDash cricket YouTube titles and SEO metadata. |
 | `style-sampling` | Create a new episode in an established video style. |
 | `watchpay-chinese-payment-gateway-setup` | WatchPay payment checkout and callback integration. |
 
