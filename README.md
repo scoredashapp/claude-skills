@@ -13,6 +13,7 @@ A collection of reusable agent skills for browser work, hosting, video productio
 | `hyperframes` | Create, edit, animate, and render HyperFrames videos. |
 | `hyperframes-cli` | HyperFrames CLI project, preview, validation, and rendering operations. |
 | `hyperframes-registry` | Find and use reusable HyperFrames visual components. |
+| `instagram-post-seo` | Create SEO-aware Instagram post and Reel captions with relevant keywords and hashtags. |
 | `media-use` | Source, generate, and prepare video media and audio. |
 | `reverse-any-video` | Rebuild a reference video as an editable HyperFrames project. |
 | `style-sampling` | Create a new episode in an established video style. |
