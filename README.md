@@ -19,6 +19,7 @@ A collection of reusable agent skills for browser work, hosting, video productio
 | `scoredash-yt-seo` | Create ScoreDash cricket YouTube titles and SEO metadata. |
 | `style-sampling` | Create a new episode in an established video style. |
 | `watchpay-chinese-payment-gateway-setup` | WatchPay payment checkout and callback integration. |
+| `wedding-card-maker` | Mobile-first animated wedding invitation as one `index.php` (video intro, scratch-card date, flower rain, guest-name links, API-key data, cPanel pre-deploy checks). |
 
 ## Use a skill
 
